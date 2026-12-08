@@ -1,0 +1,20 @@
+[gd_scene format=3 uid="uid://c5exdgxety136"]
+
+[ext_resource type="PackedScene" uid="uid://cta5mou6rh8p7" path="res://glb_models/stair_orig.blend" id="1_uu3jt"]
+[ext_resource type="Texture2D" uid="uid://8crjgrjl8vgv" path="res://texture/stone.jpg" id="2_eukmm"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_cfi14"]
+albedo_texture = ExtResource("2_eukmm")
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_eukmm"]
+points = PackedVector3Array(0.81616974, -0.41270477, 1.0158731, -0.3197023, -1, -0.99921924, -0.81869996, -0.9990444, -0.9984121, -0.5805844, 0.92063487, -1.0158731, -0.81869996, 0.90399235, 0.9984121, -0.81869996, -0.9990444, 0.9984121, 0.9917544, -1, -0.99941486, 0.9917544, -1, 0.99941486, 0.81616974, -0.41270477, -1.0158731, -0.81869996, 0.90399235, -0.9984121, -0.5805844, 0.92063487, 1.0158731, 1.006669, -0.6983662, 1.0158731, 1.006669, -0.6983662, -1.0158731, -0.35107937, -1, 0.99921924)
+
+[node name="Untitled" unique_id=1268536269 instance=ExtResource("1_uu3jt")]
+
+[node name="Cube" parent="." index="0" unique_id=800085601]
+material_override = SubResource("StandardMaterial3D_cfi14")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="Cube" index="0" unique_id=1502537507]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Cube/StaticBody3D" index="0" unique_id=2049927700]
+shape = SubResource("ConvexPolygonShape3D_eukmm")

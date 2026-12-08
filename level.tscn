@@ -1,0 +1,34 @@
+[gd_scene format=3 uid="uid://dfjnypy0f1bfj"]
+
+[ext_resource type="Texture2D" uid="uid://cgh0v227otg7e" path="res://icon.svg" id="1_u52ul"]
+[ext_resource type="PackedScene" uid="uid://bqp3s082lnm3h" path="res://player.tscn" id="2_vonw3"]
+[ext_resource type="PackedScene" uid="uid://cvysrjrd55n2e" path="res://house.tscn" id="3_oi3di"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_aupig"]
+size = Vector3(17.990723, 1, 15)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_wpl1v"]
+albedo_texture = ExtResource("1_u52ul")
+uv1_scale = Vector3(3, 2, 1)
+
+[sub_resource type="BoxMesh" id="BoxMesh_aupig"]
+size = Vector3(1.1972656, 1, 1)
+
+[node name="level" type="Node3D" unique_id=1317119271]
+
+[node name="floor" type="StaticBody3D" parent="." unique_id=1937969214]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="floor" unique_id=1518409980]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.4953613, 0, 0)
+shape = SubResource("BoxShape3D_aupig")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="floor" unique_id=568210007]
+transform = Transform3D(15, 0, 0, 0, 1, 0, 0, 0, 15, -1.4794922, 0, 0.045068264)
+material_override = SubResource("StandardMaterial3D_wpl1v")
+mesh = SubResource("BoxMesh_aupig")
+
+[node name="player" parent="." unique_id=1530746552 instance=ExtResource("2_vonw3")]
+transform = Transform3D(-0.9999999, 0, 8.742277e-08, 0, 1, 0, -8.742277e-08, 0, -0.9999999, 0, 1.6481705, -5.5922346)
+
+[node name="house" parent="." unique_id=1791263506 instance=ExtResource("3_oi3di")]
+transform = Transform3D(-2.1855694e-08, 0, 0.5, 0, 0.5, 0, -0.5, 0, -2.1855694e-08, -1.5222039, 2.863369, 12.612822)

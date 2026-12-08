@@ -1,0 +1,9 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://e1aoaq81y1t7"]
+
+[ext_resource type="Texture2D" uid="uid://dnlghkdponbbb" path="res://texture/metal.jpg" id="1_b7ag5"]
+
+[resource]
+albedo_color = Color(0.75132465, 0.7830003, 0.2981429, 1)
+albedo_texture = ExtResource("1_b7ag5")
+metallic = 0.75
+roughness = 0.42

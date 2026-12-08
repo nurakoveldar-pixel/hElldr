@@ -1,0 +1,6 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://dj6n7w5lfcefw"]
+
+[ext_resource type="Texture2D" uid="uid://8crjgrjl8vgv" path="res://texture/stone.jpg" id="1_iyp2m"]
+
+[resource]
+albedo_texture = ExtResource("1_iyp2m")

@@ -1,0 +1,41 @@
+[gd_scene format=3 uid="uid://dkg083f8sjqg7"]
+
+[ext_resource type="Script" uid="uid://tlq1gs13p7p7" path="res://scenery/light_switch.gd" id="1_3p06s"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_dfafi"]
+emission_enabled = true
+emission = Color(0.9137255, 0.9019608, 0.7921569, 1)
+emission_energy_multiplier = 2.7
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_oi3di"]
+albedo_color = Color(0.8705189, 0.80154526, 0.7511495, 1)
+roughness = 0.2
+
+[sub_resource type="BoxMesh" id="BoxMesh_aupig"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_aupig"]
+size = Vector3(1.241394, 1.7346039, 0.5157776)
+
+[node name="light switch" type="Node3D" unique_id=1081386992]
+script = ExtResource("1_3p06s")
+on_mat = SubResource("StandardMaterial3D_dfafi")
+off_mat = SubResource("StandardMaterial3D_oi3di")
+
+[node name="mesh" type="MeshInstance3D" parent="." unique_id=87375405]
+transform = Transform3D(1.2320001, 0, 0, 0, 1.7174469, 0, 0, 0, 0.41664585, 0, 0, 0)
+mesh = SubResource("BoxMesh_aupig")
+
+[node name="on" type="MeshInstance3D" parent="." unique_id=2081668927]
+transform = Transform3D(0.43099993, 0, 0, 0, 0.3631909, 0.51150835, 0, -0.23206325, 0.80053663, 0, 0.2927604, 0.33032838)
+visible = false
+mesh = SubResource("BoxMesh_aupig")
+
+[node name="off" type="MeshInstance3D" parent="." unique_id=1709260560]
+transform = Transform3D(0.431, 0, 0, 0, 0.36309695, -0.51183224, 0, 0.23221019, 0.80032974, 0, -0.293, 0.33)
+mesh = SubResource("BoxMesh_aupig")
+
+[node name="light_switch" type="StaticBody3D" parent="." unique_id=524631122]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="light_switch" unique_id=1028057573]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0027160645, 0.0008010864, 0.04774475)
+shape = SubResource("BoxShape3D_aupig")
