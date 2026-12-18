@@ -24,15 +24,13 @@ My project is a 3D first-person horror game developed using Godot 4, with 3D mod
 
 ## 3. Prototype Screenshots
 
-Screenshot 2026-12-18 at 08.57.25.png
-
-living-room.png
+IMG_8691.png
 
 *The furnished living room showing the interior design, furniture and decorations.*
 
 ### Screenshot 2: Door Interaction
 
-Screenshot 2026-12-18 at 08.56.51.png
+IMG_8690.png
 
 *The player interacting with a door using the RayCast3D detection system and E key.*
 
